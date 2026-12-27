@@ -7,7 +7,7 @@ jobs:
   check:
     runs-on: ubuntu-22.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: tracehubpm/reports-check-action@0.1.4-deepinfra
         with:
           github_token: ${{ secrets.GH_TOKEN }}
