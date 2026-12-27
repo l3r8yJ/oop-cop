@@ -5,7 +5,7 @@ on:
    types: opened
 jobs:
   check:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v4
       - uses: tracehubpm/reports-check-action@0.1.4-deepinfra
